@@ -7,6 +7,8 @@ on:
     paths:
       - 'index.html'
       - 'public/**'
+      - 'sample_report.pdf'
+      - 'sample_report_tr.pdf'
       - 'sitemap.xml'
       - 'robots.txt'
       - '.github/workflows/deploy_pages.yml'

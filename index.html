@@ -1452,8 +1452,8 @@
               <button onclick="openCheckoutModal()" class="w-full sm:w-auto px-8 py-3.5 rounded-xl badge-gradient text-black font-extrabold text-sm uppercase tracking-wider hover:opacity-95 shadow-xl transition">
                 Unlock Full Report — $79
               </button>
-              <a href="sample_report.pdf" target="_blank" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-zinc-900/90 hover:bg-zinc-800 text-zinc-200 font-bold text-xs uppercase tracking-wider border border-zinc-700 transition flex items-center justify-center space-x-2">
-                <span>📄 Preview Sample 10–15 Page Master Dossier (PDF)</span>
+              <a href="https://federal216.github.io/lambospec-ai/sample_report.pdf" target="_blank" rel="noopener" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-zinc-900/90 hover:bg-zinc-800 text-zinc-200 font-bold text-xs uppercase tracking-wider border border-zinc-700 transition flex items-center justify-center space-x-2">
+                <span>📄 Preview Product-Scoped Sample (PDF)</span>
               </a>
               <span class="text-xs text-zinc-400 font-mono">Instant PDF & WhatsApp delivery · 100% Money-back Guarantee</span>
             </div>
@@ -2778,10 +2778,12 @@
       const activeModelEl = document.getElementById('resTitle');
       const activeModel = activeModelEl ? activeModelEl.innerText.replace(/[^a-zA-Z0-9_-]/g, '_') : 'Lamborghini_Huracan_LP610';
       
-      // Download Official 10-Page Master Supercar Dossier (Min 10 Pgs Guaranteed)
+      // Open the verified product-scoped sample after checkout verification.
       const link = document.createElement('a');
-      link.href = 'sample_report.pdf';
-      link.download = 'LamboSpec_10Page_Master_Dossier_' + activeModel + '.pdf';
+      link.href = 'https://federal216.github.io/lambospec-ai/sample_report.pdf';
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.download = 'LamboSpec_Sample_Report_' + activeModel + '.pdf';
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -3093,7 +3095,8 @@
         <ul class="space-y-2 text-xs">
           <li><a href="#analyze-tool" class="hover:text-amber-400 transition">Forensic Analysis Tool</a></li>
           <li><a href="#executive-briefing" class="hover:text-amber-400 transition">Executive Video Briefing</a></li>
-          <li><a href="sample_report.pdf" target="_blank" class="hover:text-amber-400 transition">Download Official 10-Page Sample Dossier (PDF)</a></li>
+          <li><a href="https://federal216.github.io/lambospec-ai/sample_report.pdf" target="_blank" rel="noopener" class="hover:text-amber-400 transition">Download Product-Scoped Sample Report (PDF)</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.hseenglish.app" target="_blank" rel="noopener" class="hover:text-amber-400 transition">Get HSE English on Google Play</a></li>
           <li><a href="pricing.html" class="hover:text-amber-400 transition">Pricing &amp; Packages ($79 USD)</a></li>
         </ul>
       </div>
